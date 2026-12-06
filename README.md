@@ -119,4 +119,3 @@ The default database is SQLite for easy local setup. For a hosted deployment, co
 ## Configuration
 
 `.env.example` documents local settings. Never commit `.env`, production secrets, or the local database. The repository contains placeholders only.
-
